@@ -1,0 +1,6 @@
+Problem: Nurses and shift workers must write clear shift handoff notes and paperwork while exhausted after a 12-hour shift — for example, a med-surg RN finishing a night shift has to summarize patient status, pending tasks, and concerns for the incoming nurse, and could use AI to draft it faster, but most AI guides assume office work and leave healthcare workers unsure whether using AI for shift paperwork is allowed or how to begin safely.
+Who: Nurses, CNAs, and other healthcare shift workers who are beginners with AI and need plain-English help drafting shift notes and handoffs.
+Today: They either write notes from scratch while tired (errors, late charting) or paste real patient details into public AI chatbots (privacy risk), because no beginner-friendly, education-only manual exists for this exact task.
+Alternatives: 1) Generic "AI for nurses" blog posts — mention AI broadly but lack step-by-step handoff examples, printable worksheets, and privacy rules. 2) Hospital EHR training manuals — teach the charting system, not how to use AI to draft notes before entering them.
+Why this wins: Plain English, step by step, education only (never medical advice), HIPAA-aware privacy guidance, includes a printable shift-notes worksheet, and runs as a static HTML site with no accounts or signups required.
+VERDICT: BUILD

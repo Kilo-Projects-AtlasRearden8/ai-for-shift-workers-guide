@@ -1,0 +1,14 @@
+{
+  "name": "ai-for-shift-workers-guide",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Beginner manual for nurses and shift workers using AI for shift paperwork and handoffs. Education only, never medical advice. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
